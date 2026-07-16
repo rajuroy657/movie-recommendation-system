@@ -1,4 +1,4 @@
-pip show streamlit
-pip show pandas
-pip show numpy
-pip show scikit-learn
+streamlit
+pandas
+numpy
+scikit-learn
